@@ -5,10 +5,12 @@
 export uri=$1
 export database=$2
 export Collection=$3
+export BatchSizeValue=$4
+export BatchId=$5
 
 #python a.py
 
-python aaacontct.py "$uri" "$database" "$Collection"
+python aaacontct.py "$uri" "$database" "$Collection" "$BatchSizeValue" "$BatchId"
 
 #APP_NAME="rakesh:app" uri 
 #HOST="0.0.0.0"
